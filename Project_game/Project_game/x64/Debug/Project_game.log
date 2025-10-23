@@ -1,0 +1,19 @@
+﻿  BALL.cpp
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(61,22): warning C4244: “初始化”: 从“double”转换到“clock_t”，可能丢失数据
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(85,54): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(85,40): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(85,26): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(94,44): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(94,33): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(94,22): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(99,45): warning C4566: 由通用字符名称“\U0001F30B”表示的字符不能在当前代码页(936)中表示出来
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(99,39): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(99,23): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(108,54): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(108,40): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(108,26): warning C4244: “参数”: 从“double”转换到“int”，可能丢失数据
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(162,17): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(205,23): warning C4244: “=”: 从“double”转换到“LONG”，可能丢失数据
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(206,23): warning C4244: “=”: 从“double”转换到“LONG”，可能丢失数据
+C:\Users\徐\source\repos\Project_game\Project_game\BALL.cpp(264,26): warning C4244: “=”: 从“double”转换到“int”，可能丢失数据
+  Project_game.vcxproj -> C:\Users\徐\source\repos\Project_game\x64\Debug\Project_game.exe
